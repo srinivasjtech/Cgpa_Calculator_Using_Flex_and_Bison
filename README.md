@@ -6,10 +6,10 @@
 
 ### Team Members:
 
-Srinivas J (212225230276)
-Sivaprasath B (212225230268)
-Infant Vijay A (212225240052)
-Karan Kumar K (212225040171)
+#### Srinivas J (212225230276)
+#### Sivaprasath B (212225230268)
+#### Infant Vijay A (212225240052)
+#### Karan Kumar K (212225040171)
 
 
 ### Aim
