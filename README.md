@@ -4,6 +4,14 @@
 
 ### Reg. No:212225230276
 
+### Team Members:
+
+Srinivas J (212225230276)
+Sivaprasath B (212225230268)
+Infant Vijay A (212225240052)
+Karan Kumar K (212225040171)
+
+
 ### Aim
 To develop a menu-driven CGPA Calculator using Flex and Bison that accepts grades and credits for multiple semesters and calculates semester GPA and final CGPA.
 
